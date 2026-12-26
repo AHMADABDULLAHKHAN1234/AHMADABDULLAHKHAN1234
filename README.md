@@ -1,3 +1,22 @@
+
+# Hi, I'm Ahmad Abdullah Khan 👋
+
+### Software Engineering Student | Android & Flutter Developer | MERN Stack Developer | DevOps & MLOps Enthusiast
+
+---
+
+## 👨‍💻 About Me
+
+- 🎓 Software Engineering Student actively seeking **Internship Opportunities**.
+- 📱 Mobile Application Developer specializing in **Android Native & Flutter**.
+- 🌐 Building full-stack applications using the **MERN Stack**.
+- 🤖 Passionate about **Artificial Intelligence, Generative AI, Machine Learning & MLOps**.
+- 🔬 Published Research Paper on **Machine Learning-Based Malware Detection**.
+- 🐳 Working with Docker, containerization and DevOps tools.
+- ⚙️ Exploring CI/CD, Kubernetes, ML Model Deployment and MLOps Engineering.
+
+---
+
 ## 🛠️ Skills
 
 ### Languages
@@ -46,3 +65,80 @@
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white)
+
+---
+
+## 📱 Android & Flutter Projects
+
+- Student Management App
+- Login & Registration App
+- Firebase Authentication App
+- Expense Tracker
+- Notes Application
+
+## 🌐 MERN Stack Projects
+
+- E-Commerce Website
+- Student Portal
+- Blog Website
+- Personal Portfolio Website
+
+## 🤖 AI & Generative AI Projects
+
+- AI Chatbot Agent
+- AI Job Assistant Agent
+- Auto Email Replier Agent
+- Tourist Finder Agent
+
+## ⚙️ DevOps & MLOps Projects
+
+- Dockerized Malware Detection System
+- Malware Detection Application Deployment
+- Docker Containerization & Execution
+- ML Model Deployment
+- CI/CD Pipeline Experimentation
+- MLOps Workflow Exploration
+
+---
+
+## 🔬 Research & Publications
+
+- 📄 Published Research Paper on **Malware Detection**.
+- 🧠 Worked on Machine Learning-Based Malware Detection.
+- 🔍 Explored Malware Classification and Detection Techniques.
+- 🐳 Used Docker to run and manage research environments.
+
+---
+
+## 💼 Professional Experience
+
+- **Flutter Development Intern** | Ezitech Software House
+- **Android Development Intern** | HexSoftwares
+- **Software Engineering Student**
+
+---
+
+## 🎯 Current Focus
+
+- Advanced Flutter & Android Development.
+- MERN Stack Development.
+- DevOps, Docker & Kubernetes.
+- MLOps and Machine Learning Deployment.
+- Generative AI & Intelligent Agents.
+- AI-Based Malware Detection Research.
+
+---
+
+## 📫 Connect With Me
+
+- 🌐 **Portfolio:** [ahmad-abdullah.web.app](https://ahmad-abdullah.web.app)
+- 💼 **LinkedIn:** [Ahmad Abdullah Khan](https://www.linkedin.com/in/ahmad-abdullah-khan-515142336)
+- 📧 **Email:** [ahmadabdullahk30@gmail.com](mailto:ahmadabdullahk30@gmail.com)
+- 🐙 **GitHub:** [AHMADABDULLAHKHAN1234](https://github.com/AHMADABDULLAHKHAN1234)
+
+---
+
+### 💬 Developer Mindset
+
+> **Code • Learn • Build • Automate • Innovate**
+
